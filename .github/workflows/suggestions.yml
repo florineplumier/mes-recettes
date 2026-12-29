@@ -1,0 +1,18 @@
+name: Nouvelles idées de recettes
+on:
+  schedule:
+    - cron: "0 5 * * 5" # chaque vendredi matin
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  idees:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/suggestions.py
+      - run: |
+          git config user.name "idees-recettes"
+          git config user.email "actions@users.noreply.github.com"
+          git add suggestions.json
+          git diff --cached --quiet || (git commit -m "Nouvelles idées de recettes" && git push)
