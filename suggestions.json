@@ -1,6 +1,49 @@
 {
-"maj": "2026-12-29",
+"maj": "2027-01-01",
 "idees": [
+{
+"id": "idee-2026-12-biscuits-amandes-rose-chocolat-blanc-html",
+"titre": "Biscuits aux amandes, rose et chocolat blanc",
+"categorie": "dessert",
+"ingredients": [
+"200 g de farine ordinaire (T55 ou T65)",
+"50 g amandes (en poudre)",
+"110 g beurre (demi-sel ou doux avec une pointe de fleur de sel)",
+"1 oeufs",
+"8 boutons de roses séchée (retirer le coeur et ne garder que les pétales)",
+"90 g sucre (semoule)",
+"150 g de chocolat blanc",
+"1-2 càs eau de rose"
+],
+"photo": "https://www.undejeunerdesoleil.com/wp-content/uploads/2026/12/Biscuits_amandes_chocolat_blanc_rose.jpg",
+"portions": 20,
+"temps": 165,
+"lien": "https://www.undejeunerdesoleil.com/2026/12/biscuits-amandes-rose-chocolat-blanc.html",
+"source": "undejeunerdesoleil.com"
+},
+{
+"id": "idee-ile-flottante-amandes-caramel",
+"titre": "Recette de l'île flottante aux amandes, crème anglaise et caramel",
+"categorie": "dessert",
+"ingredients": [
+"35 cl de crème liquide entière",
+"35 cl de lait entier",
+"11 jaunes d'œufs",
+"75 g de sucre",
+"1 belle gousse de vanille",
+"200 g de sucre",
+"20 cl de crème liquide entière",
+"4 g de fleur de sel",
+"7 blancs d'œufs (environ 210 à 220 g)",
+"75 g de sucre",
+"60 g d'amandes effilées environ"
+],
+"photo": "https://www.quatresaisonsaujardin.com/wp-content/uploads/2026/12/Ile-flottante-aux-amandes-cuisson-au-four-©-Magali-Ancenay-14.jpg",
+"portions": 8,
+"temps": 55,
+"lien": "https://www.quatresaisonsaujardin.com/ile-flottante-amandes-caramel/",
+"source": "quatresaisonsaujardin.com"
+},
 {
 "id": "idee-2026-12-granite-fruit-passion-rose-html",
 "titre": "Granité au fruit de la passion",
